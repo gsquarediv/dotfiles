@@ -4,7 +4,7 @@ alias man='LESS_TERMCAP_mb=$(tput bold; tput setaf 1) LESS_TERMCAP_md=$(tput bol
 if command -v sudo-rs &> /dev/null; then
 	alias sudo='sudo-rs '
 fi
-if command -v kitty &> /dev/null; then
+if command -v /usr/bin/kitty &> /dev/null; then
 	alias ssh='kitty +kitten ssh'
 fi
 if [ -d "${HOME}/.dotfiles" ] && command -v git &> /dev/null; then
