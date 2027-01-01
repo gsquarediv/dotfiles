@@ -17,4 +17,4 @@ endif
 set laststatus=2 " Always display the statusline in all windows
 set showtabline=2 " Always display the tabline, even if there is only one tab
 set t_Co=256
-set mouse=nv
+set mouse=nvc
